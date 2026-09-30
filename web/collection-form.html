@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+    <link rel="stylesheet" href="/styles.css">
+    <title>Add Collection | Collection Archive</title>
+</head>
+<body>
+    <nav class="site-header"><a class="brand" href="/"><span>ONE→MANY</span><small>DESIGN TRANSMISSION ARCHIVE</small></a><div class="signal-stack"><span class="signal"><i></i> LIVE DATABASE <b>CH. 001</b></span><span class="signature">(h)gaines.</span></div></nav><div class="ticker">DESIGNER → LABEL → SEASON → IMAGE → MOVEMENT → MEMORY → DESIGNER → LABEL → SEASON →</div>
+
+    <main>
+        <p class="eyebrow">ARCHIVE EDITOR / COLLECTION</p><h1 id="form-title">Add a Collection</h1>
+        <p id="status"></p>
+
+        <form id="collection-form">
+            <p>
+                <label for="label">Label or fashion house</label><br>
+                <input id="label" name="label" required>
+            </p>
+
+            <p>
+                <label for="name">Collection name</label><br>
+                <input id="name" name="name">
+            </p>
+
+            <p>
+                <label for="season">Season</label><br>
+                <input id="season" name="season" required>
+            </p>
+
+            <p>
+                <label for="release-year">Release year</label><br>
+                <input
+                    id="release-year"
+                    name="release_year"
+                    type="number"
+                    min="1900"
+                    max="2100"
+                    required
+                >
+            </p>
+
+            <p>
+                <label for="collection-status">Status</label><br>
+                <select
+                    id="collection-status"
+                    name="status"
+                    required
+                >
+                    <option value="concept">Concept</option>
+                    <option value="in-production">In production</option>
+                    <option value="released">Released</option>
+                    <option value="archived">Archived</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="piece-count">Piece count</label><br>
+                <input
+                    id="piece-count"
+                    name="piece_count"
+                    type="number"
+                    min="0"
+                >
+            </p>
+
+            <p>
+                <label for="description">Description</label><br>
+                <textarea
+                    id="description"
+                    name="description"
+                    rows="6"
+                ></textarea>
+            </p>
+
+            <fieldset>
+                <legend>Curated media</legend>
+                <p>
+                    <label for="source-url">Collection source URL</label><br>
+                    <input
+                        id="source-url"
+                        name="source_url"
+                        type="url"
+                        placeholder="https://www.vogue.com/..."
+                    >
+                </p>
+                <p>
+                    <label for="youtube-video">YouTube URL or video ID</label><br>
+                    <input
+                        id="youtube-video"
+                        name="youtube_video_id"
+                        placeholder="https://www.youtube.com/watch?v=..."
+                    >
+                </p>
+                <small>
+                    Use a trusted source and an official brand or publisher video.
+                </small>
+            </fieldset>
+
+            <button id="submit-button" type="submit">
+                Save collection
+            </button>
+        </form>
+    </main>
+
+    <footer class="site-footer"><span>PUBLIC ACCESS / OPEN ARCHIVE</span><span class="digital-signature">(h)gaines.</span><span class="footer-year">NYC</span></footer>
+
+    <script src="/layout.js" defer></script>
+    <script src="/api.js" defer></script>
+    <script src="/collection-form.js" defer></script>
+</body>
+</html>

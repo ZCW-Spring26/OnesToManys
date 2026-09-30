@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+    <link rel="stylesheet" href="/styles.css">
+    <title>Designer | Collection Archive</title>
+</head>
+<body>
+    <nav class="site-header"><a class="brand" href="/"><span>ONE→MANY</span><small>DESIGN TRANSMISSION ARCHIVE</small></a><div class="signal-stack"><span class="signal"><i></i> LIVE DATABASE <b>CH. 001</b></span><span class="signature">(h)gaines.</span></div></nav><div class="ticker">DESIGNER → LABEL → SEASON → IMAGE → MOVEMENT → MEMORY → DESIGNER → LABEL → SEASON →</div>
+
+    <main>
+        <p id="status">Loading designer...</p>
+
+        <section id="profile" hidden>
+            <p id="profile-id" class="eyebrow"></p><h1 id="designer-name" class="profile-title"><span id="designer-flag" class="profile-flag"></span><span id="designer-name-text"></span></h1>
+            <div class="profile-intro"><p id="designer-details"></p><p id="designer-biography"></p></div>
+            <p id="designer-website" class="external-link"></p>
+
+            <div class="actions">
+            <p>
+                <a id="add-collection-link" href="#">
+                    Add a collection
+                </a>
+            </p>
+            <p>
+                <a id="edit-designer" href="#">
+                    Edit designer
+                </a>
+            </p>
+            <p>
+                <button id="delete-designer" type="button">
+                    Delete designer
+                </button>
+            </p>
+            </div>
+            <section class="section"><div class="section-heading"><h2>Collections</h2><span id="collection-count"></span></div><ul id="collection-list" class="collection-list"></ul></section>
+        </section>
+    </main>
+
+    <footer class="site-footer"><span>PUBLIC ACCESS / OPEN ARCHIVE</span><span class="digital-signature">(h)gaines.</span><span class="footer-year">NYC</span></footer>
+
+    <script src="/layout.js" defer></script>
+    <script src="/flags.js" defer></script>
+    <script src="/designer.js" defer></script>
+</body>
+</html>
